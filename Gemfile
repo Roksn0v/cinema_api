@@ -10,7 +10,7 @@ gem "activeadmin", "~> 3.3"
 gem "sass-rails"
 gem "uglifier"
 gem "coffee-rails"
-gem "sprockets", "<4"
+gem "sprockets", "<5"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 # gem "jbuilder"
 # Use Redis adapter to run Action Cable in production
